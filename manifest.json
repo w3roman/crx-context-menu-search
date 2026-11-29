@@ -16,8 +16,8 @@
   },
   "options_page": "html/options.html",
   "icons": {
-    "16": "img/icons/search-zoom/16x16.png",
-    "48": "img/icons/search-zoom/48x48.png",
-    "128": "img/icons/search-zoom/128x128.png"
+    "16": "img/icons/16.png",
+    "48": "img/icons/48.png",
+    "128": "img/icons/128.png"
   }
 }
