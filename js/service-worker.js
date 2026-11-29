@@ -5,7 +5,7 @@ importScripts('config.js')
 function setContextMenuItems(fieldsets) {
   const contexts = ['image', 'selection']
   fieldsets.forEach((fieldset, index) => {
-    if (fieldset.enabled === false) {
+    if (fieldset.enabled === false) { // Else `undefined` or `true`
       return
     }
     const options = { id: '' + index,  contexts }
