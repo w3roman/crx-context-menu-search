@@ -8,7 +8,7 @@ function setContextMenuItems(fieldsets) {
     if (fieldset.enabled === false) { // Else `undefined` or `true`
       return
     }
-    const options = { id: '' + index,  contexts }
+    const options = { id: '' + index,  contexts } // `enabled: true` by default
     if (fieldset.name === '_separator_') {
       options.type = 'separator'
     } else {
