@@ -14,7 +14,10 @@
   "action": {
     "default_title": "Options"
   },
-  "options_page": "html/options.html",
+  "options_ui": {
+    "page": "html/options.html",
+    "open_in_tab": true
+  },
   "icons": {
     "16": "img/icons/16.png",
     "48": "img/icons/48.png",
