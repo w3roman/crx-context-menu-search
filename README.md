@@ -15,8 +15,6 @@ If you have any questions, please contact me by email.
 
 Source code: https://github.com/w3roman/crx-context-menu-search.
 
----
-
 ![Context Menu Search - Example](img/screenshots/1280x800/example.jpg)
 
 ---
