@@ -107,6 +107,4 @@ chrome.contextMenus.onClicked.addListener((info) => {
   })
 })
 
-chrome.action.onClicked.addListener(() => {
-  chrome.runtime.openOptionsPage(() => {})
-})
+chrome.action.onClicked.addListener(() => chrome.runtime.openOptionsPage())
