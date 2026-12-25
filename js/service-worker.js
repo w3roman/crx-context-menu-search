@@ -3,7 +3,6 @@
 const app = {}
 
 app.initialStorage = {
-  addUtmSource: true,
   fieldsets: [{
     name: 'Google Exact Match',
     url: 'https://www.google.com/search?q="%s"',
@@ -54,11 +53,11 @@ chrome.runtime.onInstalled.addListener((details) => {
       if (details.reason === 'install') {
         chrome.runtime.openOptionsPage().then()
       }
-      else if (details.reason === 'update') {
-        chrome.storage.local.set({updateMessage: 'The extension has been updated'}).then(
-          () => chrome.runtime.openOptionsPage().then()
-        )
-      }
+      // else if (details.reason === 'update') {
+      //   chrome.storage.local.set({updateMessage: 'The extension has been updated'}).then(
+      //     () => chrome.runtime.openOptionsPage().then()
+      //   )
+      // }
     })
   )
 })
@@ -101,10 +100,6 @@ chrome.contextMenus.onClicked.addListener((info) => {
         ? info.srcUrl
         : info.selectionText
     url = url.replace('%s', encodeURIComponent(text))
-    if (storage.addUtmSource) {
-      url += url.includes('?') ? '&' : '?'
-      url += 'utm_source=chromewebstore.google.com/detail/idpcgabojogahgmhdgnjkmdliaeeofka'
-    }
     chrome.tabs.query(
       {active: true, currentWindow: true},
       (tabs) => {

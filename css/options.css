@@ -132,6 +132,7 @@ h2 {
   align-items: center;
   gap: .2rem;
   justify-content: center;
+  margin: auto;
 }
 
 .controls-box label input {
